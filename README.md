@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PulseOps Lite – Cloud Incident & Alert Management Platform
 
 ## 1. Project overview
@@ -337,3 +338,7 @@ No real database credentials or JWT secrets are committed. Only `.env.example` f
 - Add role management UI for admins.
 - Add severity/status charts based on full datasets rather than recent incidents only.
 - Add CI workflow for lint, build, backend tests, and frontend tests.
+=======
+# PulseOps-Lite
+Cloud Incident and Alert Management System built using the MERN stack.
+>>>>>>> c93d2c68f1ace7c6fc62e8d29515ac8d2c80269f
