@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # PulseOps Lite – Cloud Incident & Alert Management Platform
 
 ## 1. Project overview
