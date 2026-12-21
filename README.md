@@ -149,4 +149,3 @@ Summary: Code0 assisted with repository understanding and architecture planning,
 =======
 # PulseOps-Lite
 Cloud Incident and Alert Management System built using the MERN stack.
->>>>>>> c93d2c68f1ace7c6fc62e8d29515ac8d2c80269f
